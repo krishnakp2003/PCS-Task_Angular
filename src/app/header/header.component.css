@@ -1,0 +1,51 @@
+navbar.component.css
+
+* {
+  background-color: #0667cf;
+}
+
+/* Navbar layout */
+.navbar {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #0667cf;
+}
+
+/* Branding */
+.navbar-brand {
+  font-weight: bold;
+  font-size: 1.7rem;
+  color: #f6f7f9;
+}
+
+/* Navbar links */
+.nav-link {
+  font-size: 1.1rem;
+  margin-right: 10px;
+  font-weight: 500;
+  color: #f6f7f9;
+  text-transform: uppercase;
+  transition: color 0.2s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: #ee7308;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+/* Responsive adjustments */
+@media (max-width: 991.98px) {
+  .navbar-nav {
+    text-align: center;
+    flex-direction: column;
+  }
+
+  .nav-link {
+    margin-right: 0;
+    margin-bottom: 10px;
+  }
+}

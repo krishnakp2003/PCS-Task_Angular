@@ -1,0 +1,33 @@
+<div class="form-container">
+  <h2>Add Student</h2>
+
+  <form [formGroup]="studentForm" (ngSubmit)="onSubmit()">
+
+    <div class="form-group">
+      <label for="Name">Name:</label>
+      <input type="text" id="Name" formControlName="name" placeholder="Enter full name" />
+      <div class="error" *ngIf="studentForm.get('name')?.invalid && studentForm.get('name')?.touched">
+        Name is required
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label for="Age">Age:</label>
+      <input type="number" id="Age" formControlName="age" placeholder="Enter age" />
+      <div class="error" *ngIf="studentForm.get('age')?.invalid && studentForm.get('age')?.touched">
+        Valid age is required
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label for="Email">Email:</label>
+      <input type="email" id="Email" formControlName="email" placeholder="Enter email" />
+      <div class="error" *ngIf="studentForm.get('email')?.invalid && studentForm.get('email')?.touched">
+        Valid email is required
+      </div>
+    </div>
+
+    <button type="submit" [disabled]="studentForm.invalid">Add Student</button>
+
+  </form>
+</div>

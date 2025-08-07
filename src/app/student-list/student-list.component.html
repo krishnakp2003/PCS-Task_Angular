@@ -1,0 +1,27 @@
+<h2 style="text-align: center; margin-top: 50px;">Student List</h2>
+
+<table border="1" cellpadding="10" cellspacing="0" style="width: 80%; margin: auto;">
+  <thead>
+    <tr>
+      <th>S.No</th>
+      <th>Name</th>
+      <th>Age</th>
+      <th>Email</th>
+      <th>Action</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let student of students; let i = index">
+      <td>{{ i + 1 }}</td>
+      <td>{{ student.name }}</td>
+      <td>{{ student.age }}</td>
+      <td>{{ student.email }}</td>
+      <td>
+        <button (click)="deleteStudent(i)">Delete</button>
+      </td>
+    </tr>
+    <tr *ngIf="students.length === 0">
+      <td colspan="5" style="text-align: center;">No students found</td>
+    </tr>
+  </tbody>
+</table>
